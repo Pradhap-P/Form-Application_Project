@@ -1,6 +1,5 @@
 import moment from "moment";
 import { createContext, useState } from "react";
-import React from "react";
 import CardCollection from "./CardCollection";
 
 export const mainContext2 = createContext();
